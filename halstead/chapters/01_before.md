@@ -20,7 +20,7 @@ In the parking lot a man is loading boxes into the trunk of his car, with his co
 
 "I don't know," she says, working her heel back into her shoe under the desk, looking down at the worksheet.
 
-"That's what I thought." Mrs. Aldana taps the worksheet twice, before walking back to the front. Chloe does the rest of the sheet in the time that is left, before getting out her book.
+"That's what I thought." Mrs. Aldana taps the worksheet twice and walks back to the front, and Chloe does the rest of the sheet in the time that is left, before getting out her book.
 
 The book comes out of the desk at every gap in the day, and it is never the only thing she is reading. In a week she reads the cereal box at breakfast, both sides, including a contest that ended in a different year, the road signs aloud from the back seat until her mom asks her to stop, her grandmother's church bulletin, and the four books at a time her library card is good for, which she has argued about with the librarian more than once. At the library, Chloe stands at the circulation counter with her stack and her library card and a plan, while the librarian works down a pile of returns with a date stamp.
 
@@ -50,7 +50,7 @@ What she reads comes back out of her at the table, in order, at length, and with
 
 "And then he stops being a jerk about it." Chloe can tell her mom isn't really paying attention or listening anymore, since her eyes have gone somewhere past Chloe's left shoulder, but Chloe keeps going anyway.
 
-"No, he gets worse and then he stops," Chloe says, putting her fork down. "He gets worse. She starts being fine without him and he can tell. So he gets meaner at exactly the point where she stops needing him. That's backwards. Except it isn't. That's exactly when you'd get mean."
+"No, he gets worse and then he stops," Chloe says, putting her fork down. "He gets worse. She doesn't need him as much anymore and he can tell, so he's meaner. It's kind of backwards, but not really."
 
 Her mom points towards Chloe's plate, and Chloe pauses long enough to take a bite. "And she likes having him there by the end, but she keeps it to herself, and you just know anyway. You know because of the little things. She saves him the last bite every time. She stops complaining about the noise he makes when he chews."
 
@@ -78,7 +78,7 @@ She takes the book out to recess and leaves it on the wall by the door, spine up
 
 "It just was," Kayleigh says, and throws the ball before Chloe can say anything else.
 
-Kayleigh cheated. Chloe is sure of it, because the same catch put Maddie on the wall ten minutes ago with everybody watching. What she cannot work out is why nobody minds. Maddie is still sitting there and does not say anything. The girl who called Maddie out is standing close enough to have seen the whole thing and goes on playing. Chloe looks around the blacktop for somebody else to be annoyed about it and there is nobody. She plays two more rounds and lets the third throw go past her without reaching for it. Nobody calls her back in. She goes and stands by the door next to her book with her arms crossed, and the game goes on behind her at the volume it had before, and at the whistle the line forms without anybody looking around for her.
+Kayleigh cheated. Chloe is sure of it, because the same catch put Maddie on the wall ten minutes ago with everybody watching. What she cannot work out is why nobody minds. Maddie is still sitting there and does not say anything. The girl who called Maddie out is standing close enough to have seen it and goes on playing. Chloe looks around the blacktop for somebody else to be annoyed about it and there is nobody. She plays two more rounds and lets the third throw go past her without reaching for it. Nobody calls her back in. She goes and stands by the door next to her book with her arms crossed, and the game goes on behind her at the volume it had before, and at the whistle the line forms without anybody looking around for her.
 
 In October, back inside, Peanut climbs the bars of his cage towards the clip lamp, with Chloe's chin on her folded arms close enough to smell the wood chips under the heat.
 
@@ -90,13 +90,13 @@ A chair squeaks behind her while Peanut keeps washing his face, so they must not
 
 "He flew too close to the sun," she says, louder, "and now he's in the wood chips. It was worse for Icarus. He only had the ocean."
 
-Kayleigh Burns turns around in her seat and looks at her. "You talk weird," she says, turning back before Chloe has worked out whether an answer is expected.
+Kayleigh Burns turns around in her seat and looks at her. "You talk weird," she says, and turns back. Chloe is still working out whether an answer is expected.
 
 "Yeah," Chloe says. The word lands somewhere Chloe was not expecting it to land. She goes back over the sentence twice looking for the part that was weird, and it comes out the same both times. For the rest of the morning she sits on her hands even when she knows the answer. In the cafeteria she peels the crust off her sandwich in a long unbroken piece and leaves both parts untouched, lining the strip up along the edge of her tray.
 
 ________________
 
-The board still has yesterday's spelling list chalked half erased in the corner. In November, Mrs. Aldana asks what clouds are made of, and Chloe knows the answer. Clouds are the ocean going somewhere else, and the whole sentence is in her mouth, her hand already up, until she looks at the back of Kayleigh Burns's head and takes it down to one word.
+The board still has yesterday's spelling list chalked half erased in the corner. In November, Mrs. Aldana asks what clouds are made of, and Chloe knows the answer. Clouds are the ocean going somewhere else, and the sentence is in her mouth, her hand already up, until she looks at the back of Kayleigh Burns's head and takes it down to one word.
 
 "Water," she says, and Mrs. Aldana says good and moves on.
 
@@ -106,7 +106,7 @@ The full answer comes first, every time, and she has to catch it before it gets 
 
 On Fridays, Mrs. Aldana reads the best paper out loud without saying whose it is. In November it is Chloe's, a few sentences about a dog with a missing leg that ran anyway, after which the room goes quiet. In December the assignment has a minimum word count and she writes the minimum, about a boat, but the paper read out is Maddie's, which everybody guesses correctly.
 
-The papers Mrs. Aldana keeps go across a table on a Thursday evening in November. Conferences are that evening and both her parents go in, while Chloe sits on the corridor floor with a book, the smell of floor wax coming off the janitor's cart. For minutes and minutes she is close enough to hear them talking but too far to make out the words, and she counts the words she can't catch. The door opens mid-sentence, her mom saying thank you so much in the phone voice and her dad saying we appreciate it.
+Back in November, on a Thursday evening, the papers Mrs. Aldana keeps go across a table at conferences. Both her parents go in, while Chloe sits on the corridor floor with a book, the smell of floor wax coming off the janitor's cart. For minutes and minutes she is close enough to hear them talking but too far to make out the words, and she counts the words she can't catch. The door opens mid-sentence, her mom saying thank you so much in the phone voice and her dad saying we appreciate it.
 
 While her dad drives, her mom holds the papers Mrs. Aldana gave them up against the streetlights to read. "She says you're among the strongest readers she's had, and she said it twice." She turns a page. "She also says you have some trouble focusing, which is the part I want to talk about. Do you have trouble focusing?"
 
@@ -120,7 +120,7 @@ The parking lot, the boxes, the question that had already happened without her: 
 
 "Huh," her dad says, and looks back at the road, and the heater ticks the rest of the way home, until the last light before their street, where her mom turns the papers face down on her knees.
 
-The papers go with them to the doctor, still in the envelope they came home in, and her mom keeps them on her lap through the whole of the waiting room. There is a pencil line on the wall beside the scale with a date written under it, and this year Chloe stands above last year's mark by two inches. The doctor looks in her ears and down her throat, then has her follow his finger with her eyes only. Then her mom says she has been having a hard time at school, and he rolls his chair around to face Chloe.
+The papers go with them to the doctor, still in the envelope they came home in, and her mom keeps them on her lap through the waiting room. There is a pencil line on the wall beside the scale with a date written under it, and this year Chloe stands above last year's mark by two inches. The doctor looks in her ears and down her throat, then has her follow his finger with her eyes only. Then her mom says she has been having a hard time at school, and he rolls his chair around to face Chloe.
 
 "Do you get in trouble at school?"
 
@@ -148,9 +148,9 @@ ________________
 
 Christmas is at her grandmother's, where the house is full and Chloe knows everybody in it, collecting a sweater, a set of markers, a stack of books, saying thank you each time unprompted. "Well, somebody got grown up this year," her grandmother says, so Chloe reads in the chair by the tree until it is time to eat, then puts it face down on the arm to keep the page.
 
-The chair is too big for her at the grown-up table, so her heels swing free while she eats her potatoes and her dad, down at the far end, keeps his eyes on his plate. Her cousin Dana, who is nineteen, sits down next to her. "How's school?" she asks.
+The chair is too big for her at the grown-up table, so her heels dangle while she eats her potatoes and her dad, down at the far end, keeps his eyes on his plate. Her cousin Dana, who is nineteen, sits down next to her. "How's school?" she asks.
 
-"It's good," Chloe says. "We're doing the water cycle," she starts to say about the water cycle, then stops herself.
+"It's good," Chloe says. "We're doing the water cycle, and -" she starts to say, then stops herself.
 
 "Do you have a favorite subject?"
 
@@ -174,7 +174,7 @@ Chloe presses closer to the cold glass and keeps her eyes shut for the rest of t
 
 ________________
 
-In January they read the book about a boy and a sled dog out loud, going around the room, and the radiator ticks all the way through the first chapter. Chloe had read the whole thing on Tuesday, finishing it on the bathroom floor, because she couldn't wait to find out whether the dog lived.
+In January they read the book about a boy and a sled dog out loud, going around the room, and the radiator ticks all the way through the first chapter. Chloe had read all of it on Tuesday, finishing it on the bathroom floor, because she couldn't wait to find out whether the dog lived.
 
 Aiden R. is reading aloud, stopping at about every fourth word, while she follows along in her own copy for a good while. Then she turns to chapter nine and is well into it when Mrs. Aldana says her name.
 
@@ -202,7 +202,7 @@ That night at dinner she tells her parents the whole story in under two minutes,
 
 The book comes back the next morning, handed over at the door without either of them saying anything about it, and goes into her desk. School is boring for everybody, obviously, because there is one room and one worksheet for all of them, but the other children sit through it fine, while Chloe is the one who cannot. The only fix is getting better at sitting there, the way some people can hold their breath a long time and some people cannot.
 
-So in January she decides to get good at sitting there, and by February she can make a worksheet last nearly to the end by holding the pencil over the page and moving it every so often. It takes work to keep it up for a whole morning, and some mornings she loses it around the second worksheet and has to start the whole thing over after lunch. The library book stays in her desk, where she touches its corner through the day but has stopped taking it out.
+So in January she decides to get good at sitting there, and by February she can make a worksheet last nearly to the end by holding the pencil over the page and moving it every so often. It takes work to keep it up for a whole morning, and some mornings she loses it around the second worksheet and has to start over after lunch. The library book stays in her desk, where she touches its corner through the day but has stopped taking it out.
 
 ________________
 

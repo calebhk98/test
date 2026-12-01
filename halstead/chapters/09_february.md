@@ -118,7 +118,7 @@ Then she is down again, through the kitchen and out the side door into the garag
 
 Her parents look at the bike, and then at each other.
 
-"Chloe, that bike is yours. It was yours at Christmas and it is yours now, and nothing you said to me on that kitchen floor was a deal that anybody in this house was making with you."
+"Chloe, that bike is yours. It was yours at Christmas and it is yours now, and nothing you said to me on your bedroom floor was a deal that anybody in this house was making with you."
 
 "It was a deal, though. I said you could take the bike and my birthday and Christmas, and then you said yes, and you don't get to keep only the half of it you like."
 
@@ -184,7 +184,7 @@ No test arrives, but she keeps waiting for a teacher to hand her one, right thro
 
 It's dark by the time they're back on the road.
 
-Chloe talks for the whole drive, about the room she'd have and whether you get any say in which room you get. She talks about the woman who walked them around, and about whether Sam is one of the Sams here or a different Sam altogether. What she wants to know is what the food is like in April as opposed to July, and whether the robot arm on the second floor is the one from July or a newer one, and she asks her dad question after question, running each one into the next before he can answer. Somewhere in the third hour she falls asleep in the middle of a sentence about the pool; when the car stops in the driveway she wakes up and picks the sentence back up more or less where she dropped it.
+Chloe talks all through the drive, about the room she'd have and whether you get any say in which room you get. She talks about the woman who walked them around, and about whether Sam is one of the Sams here or a different Sam altogether. What she wants to know is what the food is like in April as opposed to July, and whether the robot arm on the second floor is the one from July or a newer one, and she asks her dad question after question, running each one into the next before he can answer. Somewhere in the third hour she falls asleep in the middle of a sentence about the pool; when the car stops in the driveway she wakes up and picks the sentence back up more or less where she dropped it.
 
 Her dad carries her bag in and puts it at the bottom of the stairs, and she goes through to the kitchen and pours herself a glass of water at the sink, standing on the edge of the cupboard door to reach the tap the way her parents have told her not to.
 
